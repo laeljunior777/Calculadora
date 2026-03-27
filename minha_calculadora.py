@@ -1,10 +1,16 @@
 def soma(a, b):
     return a +b
+
+def subtrai(a, b):
+    return a - b
+  
+def multiplica (a, b):
+    return a * b
 def main():
     x = int(input('x? '))
     y = int (input('y? '))
-    s = soma (x,y)
-    print(f'soma = {s}')
-
+    print(f'Soma= {soma(x,y)}')
+    print(f'Subtração = {subtrai(x, y)}')
+    print(f'Multplica = {multiplica (x, y)}')
 main()
 
